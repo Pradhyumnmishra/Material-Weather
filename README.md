@@ -15,19 +15,23 @@ Instead of simply displaying weather information, the application brings the env
 
 <!-- Add your application screenshots and demonstration GIFs here -->![Uploading Screenshot_20261230-221332.png…]()
 <img width="1080" height="2400" alt="Screenshot_20261230-221324" src="https://github.com/user-attachments/assets/bde9ef51-0e47-4263-be96-e23a5715a28a" />
+
+
+<img width="1080" height="2400" alt="Screenshot_20261230-221311" src="https://github.com/user-attachments/assets/d72e4f23-3848-46c4-ab7d-0e9920cf095c" />
+
 <img width="1080" height="2400" alt="Screenshot_20261230-221318" src="https://github.com/user-attachments/assets/d8d7b8e5-a385-4684-9e5e-15db92bc3bed" />
+
 <img width="1080" height="2400" alt="Screenshot_20261230-221301" src="https://github.com/user-attachments/assets/23acd046-d8b2-4635-bb66-bdcf0439c64e" />
 
 
-| Rain | Snow |
-|---|---|
-| Add rain screenshot/GIF | Add snow screenshot/GIF |
 
-| Storm | Sunny |
-|---|---|
-| Add storm screenshot/GIF | Add sunny screenshot/GIF |
 
----
+
+
+<img width="1080" height="2400" alt="Screenshot_20261230-221309" src="https://github.com/user-attachments/assets/20b1a4af-e1e4-4490-8989-47f344a841e8" />
+
+<img width="1080" height="2400" alt="Screenshot_20261230-221307" src="https://github.com/user-attachments/assets/0fec1ac0-656d-4f2e-9014-e2e6867c0188" />
+
 
 ## Features
 
